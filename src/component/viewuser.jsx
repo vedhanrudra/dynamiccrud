@@ -171,7 +171,7 @@ function Viewuser() {
                         to="/"
                         className="inline-block bg-gray-600 hover:bg-gray-700 text-white font-semibold py-2 px-4 rounded"
                     >
-                        Back to List
+                        Back 
                     </Link>
                 </div>
             </div>

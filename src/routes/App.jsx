@@ -1,8 +1,7 @@
 import React from "react";
-import "./App.css";
-import Table from "./Table";
-import Create from "./create";  
-import Viewuser from "./viewuser";
+import Table from "../component/Table";
+import Create from "../component/create";  
+import Viewuser from "../component/viewuser";
 import { Routes, Route } from "react-router-dom";
 
 function App() {
