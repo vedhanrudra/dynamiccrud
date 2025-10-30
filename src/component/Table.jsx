@@ -11,7 +11,7 @@ import {
 } from "@/components/ui/table";
 import { useDispatch, useSelector } from "react-redux";
 import { Link } from "react-router-dom";
-import { Deleteuser} from "./userReducer";
+import { Deleteuser} from "../store/userReducer";
 import { FaEye} from "react-icons/fa";
 import { MdDelete } from "react-icons/md";
 import { FiEdit } from "react-icons/fi";
